@@ -1,0 +1,18 @@
+#creator-text {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #39FF14; /* Color verde neón */
+  font-size: 100px;
+  text-align: center;
+  font-style: italic;
+  text-shadow: 0 0 32px #39FF14, 0 0 40px #39FF14, 0 0 30px #39FF14; /* Sombra que le da el efecto de brillo */
+  z-index: 10;
+  animation: blink 1.5s infinite alternate; /* Aplica la animación de parpadeo */
+}
+
+@keyframes blink {
+  0% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
